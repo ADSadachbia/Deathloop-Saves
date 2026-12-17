@@ -14,7 +14,7 @@ These save files come with full inventories of all trinkets, a collection of eve
     * [Who Should Use These?](#who-should-use-these)
     * [Who Shouldn't use these?](#who-shouldnt-use-these)
 * [Installation](#installation)
-    * [Steam](#steam)
+    * [Steam / Epic Games](#steam--epic-games)
     * [Game Pass](#game-pass)
 * [Additional Details](#additional-details)
     * [Protect the Loop](#protect-the-loop)
@@ -40,7 +40,7 @@ The `Mid_Game_Save` collection also includes intermediary saves from just after 
 
 Additionally, the saves have the following features on Colt:
 
-* The easy-to-spin code `A220` for Egor's machine
+* The easy-to-spin code `B000` for Egor's machine
 * Every personal trinket in the game, including the elusive Vampire trinket, neatly sorted
 * Every weapon & weapon trinket in the game, neatly sorted
 * Duplicates of all one-handed weapons for dual-wielding
@@ -81,7 +81,7 @@ What this collection of save files doesn't include:
 
 ## Installation
 
-Installation refers to the process of downloading these files and using them to replace your existing Deathloop save file. This is easiest on Steam, but is also possible for Game Pass players.
+Installation refers to the process of downloading these files and using them to replace your existing Deathloop save file. This is easiest on Steam or Epic Games, but is also possible for Game Pass players.
 
 While it may be possible to use these save files on other platforms, I don't know how. It also may not be possible. 
 
@@ -93,20 +93,20 @@ If you have Git, you probably don't need any instructions on cloning or forking 
 
 It is highly recomended you make a backup of your original save file before trying to replace it with one of these. If something goes wrong, you don't want to lose all your progress. 
 
-### Steam
+### Steam / Epic Games
 
-To use these saves on Steam, you just need to locate your existing saved game and overwrite the file `save.dloop` with the appropriate save file from this repo. 
+To use these saves on Steam or Epic Games, you just need to locate your existing saved game and overwrite the file `save.dloop` with the appropriate save file from this repo. 
 
-The steam save file is usually located here: 
+The Steam/Epic Games save file is usually located here: 
 `%USERPROFILE%\Saved Games\Arkane Studios\Deathloop\base\savegame\<user-id>\SLOT01`
 
-`%USERPROFILE%` is your username on your computer, `<user-id>` stands in for your Steam ID. Once you find the Deathloop save folder inside `/Arkane Studios/`, it's pretty straightforward. 
+`%USERPROFILE%` is your username on your computer, `<user-id>` stands in for your Steam ID or Epic account ID. Once you find the Deathloop save folder inside `/Arkane Studios/`, it's pretty straightforward. 
 
 Remember to make a backup of your save file, then simply drag and overwrite your existing save file with whichever of these saves you wish to use. 
 
 ### Game Pass
 
-Transferring these Steam save games to Game Pass is a little more complicated. Luckily, some people have already worked out the kinks. 
+Transferring these Steam or Epic Games save games to Game Pass is a little more complicated. Luckily, some people have already worked out the kinks. 
 
 You'll just need a file editor, like Notepad++ (not regular Notepad), that can correctly read and save the Null characters in the save game. 
 
@@ -120,9 +120,9 @@ Then you'll need to locate your Game Pass save, which by default can be found he
 
 There are three files in there. One is a small 1kb file with a bunch of random numbers and letters as the file name, along with a `container.#` file. Ignore both of these. You want the largest file, also with a bunch of random numbers and letters as a name, and missing a file extension.
 
-Backup the file somewhere (that's your save), copy the name of the file, and then drop your modified Steam save (`save.dloop`) file in the save game folder. 
+Backup the file somewhere (that's your save), copy the name of the file, and then drop your modified Steam/Epic Games save (`save.dloop`) file in the save game folder. 
 
-Rename the Steam save to random letters and numbers you copied from the other file name, and make sure you remove the `.dloop` file extension. You may have to change your file explorer preferences so that file extensions are visible. 
+Rename the save to random letters and numbers you copied from the other file name, and make sure you remove the `.dloop` file extension. You may have to change your file explorer preferences so that file extensions are visible. 
 
 Congratulations! Start up Deathloop, and your save file should be successfully overwritten. If it doesn't work for some reason, check out the original guide below, and remember, you can always drop the backup of your original save back into the save game folder to return to your original game. 
 
