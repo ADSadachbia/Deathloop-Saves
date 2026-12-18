@@ -41,6 +41,10 @@ The `Mid_Game_Save` collection also includes intermediary saves from just after 
 Additionally, the saves have the following features on Colt:
 
 * The easy-to-spin code `B000` for Egor's machine
+* The classical code `0451` for the Colt tunnel
+* The easy-to-cut `0123` pattern for the nuke wires
+* The easy-to-spin code `0B0` for the Spies HQ doors (all three, on the endgame)
+* Ring the doorbell `2` times to open each spy hideout (on the endgame savefiles)
 * Every personal trinket in the game, including the elusive Vampire trinket, neatly sorted
 * Every weapon & weapon trinket in the game, neatly sorted
 * Duplicates of all one-handed weapons for dual-wielding
